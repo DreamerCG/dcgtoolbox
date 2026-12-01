@@ -13,7 +13,7 @@ case "$batocera_version" in
 	41)
 		folder_version=41
 		;;
-	4[2-4])
+	4[2-5])
 		folder_version=42
 		;;
 	*)

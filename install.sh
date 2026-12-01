@@ -21,9 +21,9 @@ if [[ -z "$version" ]]; then
 fi
 
 # Vérification stricte : uniquement ju Batocera 4 autorisée
-[[ "$version" =~ ^(41|42|43|44)$ ]] || {
+[[ "$version" =~ ^(41|42|43|44|45)$ ]] || {
     echo "ERROR: Batocera non supportée (détectée: $version)"
-    echo "Versions supportées : 41, 42, 43, 44"
+    echo "Versions supportées : 41, 42, 43, 44,45"
     exit 1
 }
 
